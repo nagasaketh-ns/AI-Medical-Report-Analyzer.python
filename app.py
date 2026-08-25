@@ -6,10 +6,10 @@ API_KEY = st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=API_KEY)
 
 LANG_TEXT = {
-    "English": {"title": "📋 AI Medical Report Analyzer - Gemini 3.6", "upload": "Upload ANY Report (CBC, BP, Sugar, Cancer, HIV)", "btn": "Analyze in"},
-    "Telugu": {"title": "📋 AI వైద్య నివేదిక - Gemini 3.6", "upload": "ఏదైనా రిపోర్ట్ అప్‌లోడ్ చేయండి", "btn": "విశ్లేషించు"},
-    "Tamil": {"title": "📋 AI மருத்துவ அறிக்கை - Gemini 3.6", "upload": "ஏதேனும் அறிக்கையை பதிவேற்றவும்", "btn": "பகுப்பாய்வு செய்"},
-    "Hindi": {"title": "📋 AI मेडिकल रिपोर्ट - Gemini 3.6", "upload": "कोई भी रिपोर्ट अपलोड करें", "btn": "विश्लेषण करें"}
+    "English": {"title": "📋 AI Medical Report Analyzer ", "upload": "Upload ANY Report (CBC, BP, Sugar, Cancer, HIV)", "btn": "Analyze in"},
+    "Telugu": {"title": "📋 AI వైద్య నివేదిక ", "upload": "ఏదైనా రిపోర్ట్ అప్‌లోడ్ చేయండి", "btn": "విశ్లేషించు"},
+    "Tamil": {"title": "📋 AI மருத்துவ அறிக்கை ", "upload": "ஏதேனும் அறிக்கையை பதிவேற்றவும்", "btn": "பகுப்பாய்வு செய்"},
+    "Hindi": {"title": "📋 AI मेडिकल रिपोर्ट ", "upload": "कोई भी रिपोर्ट अपलोड करें", "btn": "विश्लेषण करें"}
 }
 
 def get_ai_analysis(img, language):
